@@ -19,7 +19,7 @@ const Home = () => {
           </p>
         </div>
         <div className="text-center mb-13">
-          <button className="bg-[#2a77c9] text-white rounded-full px-10 py-2 font-normal text-xl font-family-poppins">
+          <button className="bg-secondary text-white rounded-full px-10 py-2 font-normal text-xl font-family-poppins">
             View Menu
           </button>
         </div>
@@ -46,7 +46,10 @@ const Home = () => {
           </div>
         </div>
         {/* Item Cards */}
-        <div className="border grid place-content-center">
+        <div className="borderr w-full flex overflow-scroll ">
+          <ItemCard/>
+          <ItemCard/>
+          <ItemCard/>
           <ItemCard/>
         </div>
       </div>

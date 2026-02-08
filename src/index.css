@@ -3,10 +3,15 @@
 @theme {
   --color-primary: #370d6e;
   --color-background: #fdf3f8;
+  --color-background2: #fefcfe;
+  --color-secondary: #4f93c1;
   --font-family-playfair: "Playfair Display", serif;
   --font-family-poppins: "Poppins", sans-serif;
 }
 
 html{
   box-sizing: border-box;
+  background-color: #fdf3f8;
 }
+
+/* --color-secondary: #2a77c9; */
