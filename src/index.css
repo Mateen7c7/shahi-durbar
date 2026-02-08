@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+@theme {
+  --color-primary: #370d6e;
+  --color-background: #fdf3f8;
+  --font-family-playfair: "Playfair Display", serif;
+  --font-family-poppins: "Poppins", sans-serif;
+}
+
+html{
+  box-sizing: border-box;
+}
